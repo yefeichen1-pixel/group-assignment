@@ -1,0 +1,1060 @@
+{
+  "base": "http://localhost:8080",
+  "startedAt": "2026-11-28T07:07:26.451Z",
+  "durationSeconds": 10,
+  "total": 210,
+  "passed": 210,
+  "failed": 0,
+  "results": [
+    {
+      "name": "A01 管理员使用正确密码登录成功并返回 token",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A02 登录结果不包含密码字段",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A03 密码错误时登录失败且提示“账号或密码错误”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A04 未携带 token 访问受保护接口返回 401",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A05 伪造 token 访问返回 401",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A06 /auth/me 返回当前用户信息",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A07 参数校验：账号密码为空返回 400 及提示",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A08 演示账号 s20260101 可正常登录（角色 STUDENT）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A08 演示账号 p20260101 可正常登录（角色 PARENT）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A08 演示账号 t001 可正常登录（角色 TEACHER）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A09 修改密码后可用新密码登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A10 原密码错误时不能修改密码",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A11 密码已改回 123456 并可登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A12 修改密码后旧令牌立即失效（401）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A13 修改资料：手机号格式错误被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "A14 修改资料：合法手机号与邮箱保存成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B01 学生访问管理端接口返回 403",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B02 教师访问管理员专属的操作日志返回 403",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B03 家长访问管理端接口返回 403",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B04 教师不能发布“全校”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B05 教师不能向非自己任教的班级发布通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B06 家长不能查看其他孩子的请假详情",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B07 家长查询他人成绩时被强制限定为自己孩子（studentId 参数被忽略）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B08 教师不能进入非任教班级的成绩录入页",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B09 语文教师不能进入数学成绩录入页",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B10 家长不能访问成绩录入",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B11 学生不能提交其他班级的作业",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B12 家长不能查看其他班级的作业详情",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B13 家长不能布置作业",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B14 家长不能查看其他班级的学生名单",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B15 家长可见班级仅限孩子所在班级",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B16 教师（t001）可见班级为班主任班级 + 任教班级（共 2 个）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B17 管理员可见全部 4 个班级",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "B18 学生不能发起家校留言",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C01 管理员发布全校通知成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C02 学生收件箱中出现该通知且状态为未读",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C03 通知详情返回发布人、发布时间与置顶标记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C04 学生打开通知后自动记为已读，未读数减 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C05 置顶通知排在收件箱最前",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C06 阅读统计：应读人数 > 0，已读人数 ≥ 1，含未读名单",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C07 阅读率在 0-100 之间",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C08 催阅成功，提醒人数等于未读人数",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C09 未读家长收到站内提醒，并能在收件箱看到通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C10 全校通知对其他年级教师同样可见",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C11 班主任发布班级通知，“我发布的”中带阅读统计",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C12 本班学生收到，其他班学生收不到",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C13 任教本班的科任教师也能收到班级通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C14 撤回后学生无法再查看该通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C15 草稿对学生不可见，发布后可见",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C16 置顶与删除通知成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C17 教师不能修改他人发布的通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C18 教师不能查看他人通知的阅读统计",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C19 班级通知未选择班级返回 400",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D01 学生历次成绩：高一已发布考试共 2 次（十月月考、期中）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D02 每次成绩包含 9 个科目的得分、班级/年级排名及平均分",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D03 总分 = 各科之和，年级排名在有效范围内",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D04 日期字段统一为 yyyy-MM-dd HH:mm:ss 格式",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D05 查看指定考试完整成绩（班级 20 人、年级 60 人）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D06 未发布的考试学生无法查看成绩",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D07 家长查看孩子成绩趋势：2 个数据点，含总分、排名、班级平均",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D08 单科趋势返回该科每次考试的得分与排名",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D09 学情报告自动生成文字结论（≥ 3 段）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D10 学情报告含成绩等级、与上次考试的排名变化",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D11 学情报告给出优势/待提升学科与建议",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D12 缺考科目标记为缺考且不计入总分",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D13 任课教师进入录入页：20 名学生，成绩为空",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D14 批量录入 20 名学生的数学成绩成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D15 成绩超过满分被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D16 负分被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D17 不能给其他班级学生录入成绩",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D18 下载成绩录入模板（预填学生名单）为有效 xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D19 Excel 导入成绩：20 行全部成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D20 已发布的考试教师不能修改成绩",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D21 管理员发布考试后，学生历次成绩变为 3 次",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D22 发布后自动计算总分及班级/年级排名",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D23 班级第 1 名（150 分）的数学班级排名为 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D24 发布后家长收到“考试成绩发布”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D25 撤销发布后学生不可见，可再次发布",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D26 教师不能发布考试",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D27 班级成绩分析：9 科统计（平均分、最高、最低、及格率、优秀率）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D28 总分分布、等级分布人数之和 = 班级人数",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D29 排行榜 ≤ 10 人且按年级排名升序",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D30 班级平均总分在年级的名次（1-3）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D31 年级各班平均分对比：3 个班，名次为 1-3 且包含各科平均分",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D32 家长不能查看年级各班对比",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D33 班级成绩表：共 20 人，可按姓名搜索",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D34 导出班级成绩 Excel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "D35 任课教师可查看任课班级学生的学情报告，不能查看非任教班级学生",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E01 教师布置作业成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E02 布置后学生与家长均收到“新作业”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E03 学生作业列表显示新作业：未提交、可提交、截止时间正确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E04 要求上传附件的作业，仅填文字不能提交",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E05 学生提交作业（文字 + 附件）成功，状态变为已提交",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E06 家长可查看孩子的作业提交情况",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E07 批改前可重新提交覆盖原提交",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E08 学生提交后教师收到提醒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E09 教师查看全班提交情况：含 101 的提交，其余 19 人显示未提交",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E10 作业统计：已提交 1、未提交 19、待批改 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E11 非该作业任课教师不能批改",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E12 非法等级被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E13 教师批改后学生端显示已批改、等级 A 与评语",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E14 家长端同步看到批改结果",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E15 批改后家长收到“作业批改结果”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E16 已批改的作业不能重复提交",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E17 孩子已提交时无需督促",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E18 家长督促未提交的作业，孩子收到“家长督促”提醒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E19 只有家长可以发起督促",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E20 教师修改作业成功",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E21 有提交记录的作业不能删除，无提交的可删除",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E22 教师不能修改他人布置的作业",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E23 截止时间早于当前时间被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E24 已过补交期的历史作业状态为已结束且不可提交（演示数据）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "E25 已结束的作业提交被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F01 学生提交请假申请：生成单号，状态为待班主任审批",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F02 申请时自动写入“提交”流程记录，时长计算正确（10 小时）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F03 学生发起的请假需家长确认知晓",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F04 班主任收到待审批提醒，家长收到待确认提醒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F05 家长确认知晓后状态更新",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F06 教师不能代替家长确认",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F07 非该班班主任不能审批",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F08 班主任同意后状态为已通过，流程记录为“提交→班主任同意”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F09 审批通过后家长收到结果通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F10 已审批的申请不能重复审批",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F11 超过 72 小时的请假：班主任同意后转“待学校审批”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F12 学校管理员收到长期请假待审批提醒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F13 学校审批环节班主任无权审批",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F14 学校同意后通过，流程为“提交→班主任同意→学校同意”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F15 家长发起的请假申请人为家长，无需家长确认",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F16 驳回时必须填写意见；驳回后状态为已驳回",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F17 审批完成前申请人可撤回，流程记录含“撤回”",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F18 其他人不能撤回别人的申请",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F19 校验：结束早于开始、结束时间已过、教师发起均被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F20 请假统计：各状态数量与类型分布（班主任视角）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F21 家长只能看到自己孩子的请假记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "F22 导出请假记录 Excel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G01 教师为学生添加成长记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G02 家长总览中记录总数 +1，获奖荣誉维度计数 +1，最近记录含新记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G03 六个维度均返回计数",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G04 添加记录后家长收到“成长档案更新”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G05 非任教班级的教师不能为学生添加记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G06 记录人可修改自己录入的记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G07 其他教师不能修改他人录入的记录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G08 家长按维度筛选成长记录，且只含自己孩子",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G09 班主任撰写学期评语草稿，家长不可见",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G10 发布评语后家长可见",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G11 评语发布后家长收到通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G12 非班主任不能撰写学期评语",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "G13 删除成长记录后总数恢复",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H01 家长发起留言，默认对接班主任",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H02 教师端出现该留言，未读数 +1，发起人为家长",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H03 教师收到“收到新留言”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H04 教师打开留言看到全部内容，未读数清零",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H05 留言显示对方姓名与关联学生",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H06 教师回复后：主题状态为已回复，家长未读 1 条",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H07 家长收到“留言有新回复”通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H08 家长再次回复后主题回到“待回复”，教师未读 1；往来记录共 3 条且顺序正确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H09 回复带“是否本人发送”标记",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H10 教师可关闭主题；家长继续回复会重新打开",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H11 非参与人不能查看留言；家长不能关闭主题",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H12 任课教师发起留言，自动对接该学生的家长",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H13 教师不能向非任教班级学生发起留言；教师发起必须选择学生",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "H14 家长可指定任课教师；不能指定非本班教师",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I01 新增教师账号，默认密码 123456 可登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I02 账号重复、账号格式不合法均被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I03 新增学生并绑定家长账号，家长可登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I04 学号重复、重复绑定家长、学生未选班级均被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I05 修改账号资料后可按姓名检索到",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I06 按孩子姓名可检索到家长账号",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I07 账号角色创建后不可修改",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I08 重置密码后可用默认密码登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I09 停用账号后无法登录，启用后恢复",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I10 班主任教师、已绑定家长的学生不能删除",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I11 无业务数据的家长、学生、教师可以删除；不能删除自己",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I12 班级：新增成功；名称重复、班主任非教师被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I13 班级：可修改；空班级可删除，有学生的班级不能删除",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I14 班级列表含班主任姓名与学生人数（高一(1)班 20 人）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I15 科目：可新增删除；已有成绩数据的科目不能删除（可停用）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I16 学期：新增、设为当前学期、当前学期不可删除、恢复后可删除",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I17 任课安排：整体保存替换、同班同科不能有两位教师、可还原",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I18 教师查看自己的任课安排（t001：高一(1)班、高一(2)班语文）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I19 下载学生导入模板为有效 xlsx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I20 导入学生 1 名，并自动创建家长账号（p+学号，默认密码）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I21 重复导入同一学号被拒绝并给出错误行号",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I22 导出账号列表 Excel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I23 操作日志记录了登录、业务操作及结果",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "I24 失败的操作（密码错误）也被记录为 FAIL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J01 管理员首页看板返回统计卡片、图表与待办",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J01 教师首页看板返回统计卡片、图表与待办",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J01 家长首页看板返回统计卡片、图表与待办",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J01 学生首页看板返回统计卡片、图表与待办",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J02 管理员看板：师生数量与图表数据正确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J03 教师看板：待审批请假、待批改作业、任课班级数",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J04 家长看板：最近一次成绩、成绩趋势、成长档案分布",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J05 学生看板：作业待办与未读通知",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J06 公共数据：9 个科目、2 个学期、班级名单 20 人、学生家长信息",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J07 通知中心：未读数 > 0，全部已读后归零",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J08 全部已读仅影响本人",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J09 上传附件后可通过返回的 URL 访问，内容一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J10 不允许上传的文件类型（.exe）被拒绝",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J11 Swagger 接口文档可用，接口操作数 > 100",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "J12 Swagger UI 页面可访问",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K01 接口响应包含 X-Content-Type-Options: nosniff 与 X-Frame-Options: DENY",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K02 接口响应禁止缓存（Cache-Control: no-store）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K03 上传的非图片类文件响应带 Content-Security-Policy: sandbox（即使含脚本也无法执行）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K04 被篡改的 JWT 被拒绝（401）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K05 超长正文 / 留言被长度校验拒绝（400）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K06 连续 5 次密码错误后账号被临时锁定，密码正确也拒绝登录",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K07 登录失败与锁定均写入操作日志",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K08 管理员重置密码后，该用户已登录的令牌立即失效（401）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "K09 账号被停用后其令牌立即失效（401）",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

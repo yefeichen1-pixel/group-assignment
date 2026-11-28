@@ -1,0 +1,11 @@
+target/
+src/main/resources/static/
+upload/
+*.log
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath

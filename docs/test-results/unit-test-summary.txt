@@ -1,0 +1,26 @@
+单元测试执行记录
+=====================================================================
+命令：mvn -s settings.xml clean package（JDK 17.0.10 / Maven 3.9.11）
+日期：2026-11-28
+结果：Tests run: 33, Failures: 0, Errors: 0, Skipped: 0 —— BUILD SUCCESS
+
+-----------------------------------------------------------------------
+测试类                                      用例数  结果   耗时
+ResultTest                                       3  通过   0.06s
+RankUtilTest                                     4  通过   0.01s
+JacksonConfigTest                                8  通过   0.26s
+BusinessRuleTest                                 3  通过   0.03s
+JwtUtilTest                                      6  通过   0.30s
+LoginProtectionServiceTest                       5  通过   0.01s
+FileServiceTest                                  4  通过   0.23s
+-----------------------------------------------------------------------
+合计                                            33  全部通过
+
+覆盖内容
+- ResultTest：统一响应的成功 / 失败构造
+- RankUtilTest：竞赛排名法（正常排序、同分同名次并跳号、小数比较、空输入）
+- JacksonConfigTest：日期时间统一输出格式，兼容 4 种输入格式
+- BusinessRuleTest：成绩取值范围、请假时长文字、二级审批阈值
+- JwtUtilTest：签发与解析、令牌版本、篡改 / 非法 / 异密钥令牌被拒绝
+- LoginProtectionServiceTest：登录失败锁定、成功清零、账号名归一、账号间隔离
+- FileServiceTest：上传扩展名白名单、文件名去路径、BCrypt 加密校验、业务异常状态码

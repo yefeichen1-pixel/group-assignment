@@ -1,0 +1,28 @@
+后端地址：http://localhost:8080
+开始时间：2026-11-28 15:07:26
+
+▶ A. 认证与账号安全
+
+▶ B. 角色权限边界
+
+▶ C. 通知发布与阅读追踪
+
+▶ D. 学业成绩
+
+▶ E. 作业推送
+
+▶ F. 请假审批
+
+▶ G. 成长档案
+
+▶ H. 互动留言
+
+▶ I. 系统管理
+
+▶ J. 首页看板 / 公共数据 / 通知中心 / 文件
+
+▶ K. 安全加固
+
+========== 验收结果 ==========
+用例总数：210   通过：210   失败：0   耗时：10s
+结果已写入：C:\Users\Ff200\.zcode\workspace\default\home-school-platform\docs\test-results\api-acceptance-result.json

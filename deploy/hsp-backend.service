@@ -1,0 +1,37 @@
+# =====================================================================
+#  Linux 下以 systemd 服务方式运行后端（单 jar 部署）
+#  用法：
+#    1) 将 backend/target/hsp-backend.jar 上传到 /opt/hsp/
+#    2) 复制本文件到 /etc/systemd/system/hsp-backend.service
+#    3) 按实际情况修改数据库等环境变量后执行：
+#         systemctl daemon-reload && systemctl enable --now hsp-backend
+#       查看日志：journalctl -u hsp-backend -f
+# =====================================================================
+[Unit]
+Description=Home-School Collaboration Platform (Spring Boot)
+After=network.target mysql.service
+
+[Service]
+User=hsp
+WorkingDirectory=/opt/hsp
+ExecStart=/usr/bin/java -Dfile.encoding=UTF-8 -jar /opt/hsp/hsp-backend.jar --spring.profiles.active=prod
+Restart=on-failure
+RestartSec=5
+
+# ---- 运行环境配置（按实际环境修改）----
+# 数据库：MySQL 8.0
+Environment=DB_HOST=127.0.0.1
+Environment=DB_PORT=3306
+Environment=DB_USER=hsp
+Environment=DB_PASSWORD=请修改为数据库密码
+# JWT 密钥：不少于 32 个字符，务必更换；更换后所有用户需重新登录
+Environment=JWT_SECRET=请替换为随机生成的不少于32位的密钥字符串
+# 接口文档：生产环境保持关闭
+Environment=SWAGGER_ENABLED=false
+# 前后端分离部署时，填写前端来源（多个用逗号分隔）；同源部署保持 * 即可
+Environment=CORS_ALLOWED_ORIGINS=*
+# 附件保存目录（需保证 User 对该目录有读写权限）
+Environment=UPLOAD_DIR=/opt/hsp/upload
+
+[Install]
+WantedBy=multi-user.target

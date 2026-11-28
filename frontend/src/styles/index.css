@@ -1,0 +1,214 @@
+/* ============================================================
+ * 全局样式：主题变量、通用布局、滚动条、通用工具类
+ * ============================================================ */
+:root {
+  /* 主题色（覆盖 Element Plus） */
+  --el-color-primary: #3a6ff8;
+  --el-color-primary-light-3: #7a9cfb;
+  --el-color-primary-light-5: #a3bcfc;
+  --el-color-primary-light-7: #cbd9fd;
+  --el-color-primary-light-8: #dfe8fe;
+  --el-color-primary-light-9: #eff4ff;
+  --el-color-primary-dark-2: #2d58c9;
+  --el-color-success: #22a06b;
+  --el-color-warning: #e6a23c;
+  --el-color-danger: #f56c6c;
+  --el-color-info: #909399;
+  --el-border-radius-base: 8px;
+
+  /* 自定义变量 */
+  --hsp-sidebar-bg: #1f2a44;
+  --hsp-sidebar-active: #3a6ff8;
+  --hsp-page-bg: #f4f6fb;
+  --hsp-card-bg: #ffffff;
+  --hsp-text-main: #1f2d3d;
+  --hsp-text-sub: #6b7a90;
+  --hsp-header-h: 60px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  color: var(--hsp-text-main);
+  background-color: var(--hsp-page-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--el-color-primary);
+  text-decoration: none;
+}
+
+/* ---------- 滚动条 ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9d1de;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aab4c5;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- 页面容器 ---------- */
+.page {
+  padding: 16px;
+}
+
+.card {
+  background: var(--hsp-card-bg);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(31, 45, 61, 0.06);
+  padding: 16px 20px;
+}
+
+.card + .card {
+  margin-top: 16px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--hsp-text-main);
+  margin-bottom: 12px;
+}
+
+.card-title .sub {
+  font-size: 13px;
+  font-weight: normal;
+  color: var(--hsp-text-sub);
+}
+
+/* ---------- 表格 ---------- */
+.el-table {
+  --el-table-header-bg-color: #f7f9fc;
+  --el-table-header-text-color: #4a5568;
+}
+
+.table-card .el-table {
+  border-radius: 8px;
+}
+
+/* ---------- 工具类 ---------- */
+.text-sub {
+  color: var(--hsp-text-sub);
+}
+
+.text-success {
+  color: var(--el-color-success);
+}
+
+.text-danger {
+  color: var(--el-color-danger);
+}
+
+.text-warning {
+  color: var(--el-color-warning);
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+}
+
+.gap-8 {
+  gap: 8px;
+}
+
+.gap-12 {
+  gap: 12px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.mb-12 {
+  margin-bottom: 12px;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pre-wrap {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.9;
+}
+
+/* ---------- 文字头像 ---------- */
+.avatar-name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #5b8cff, #3a6ff8);
+  flex-shrink: 0;
+}
+
+.avatar-name.sm {
+  width: 26px;
+  height: 26px;
+  font-size: 12px;
+}
+
+/* ---------- 路由切换动画 ---------- */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.18s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 768px) {
+  .page {
+    padding: 12px;
+  }
+  .card {
+    padding: 12px 14px;
+  }
+  .hide-on-mobile {
+    display: none !important;
+  }
+}

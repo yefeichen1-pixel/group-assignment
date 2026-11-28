@@ -1,0 +1,9 @@
+package com.hsp.modules.leave.mapper;
+
+import com.baomidou.mybatisplus.core.mapper.BaseMapper;
+import com.hsp.modules.leave.entity.LeaveRequest;
+import org.apache.ibatis.annotations.Mapper;
+
+@Mapper
+public interface LeaveRequestMapper extends BaseMapper<LeaveRequest> {
+}

@@ -1,0 +1,6 @@
+# 开发环境：打印 SQL 日志，便于调试
+logging:
+  level:
+    com.hsp: debug
+    com.hsp.system.mapper: debug
+    com.hsp.modules: debug
